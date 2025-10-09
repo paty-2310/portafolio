@@ -7,6 +7,7 @@
 } 
 body {
     color: #ededed; 
+    background: #082436;
 } 
 .header{ 
     position: fixed; 
@@ -26,7 +27,10 @@ body {
     font-size: 25px; 
     color: #fff;
     text-decoration: none; 
-    font-weight: 600;  
+    font-weight: 600; 
+    cursor: default; 
+    opacity: 0; 
+    animation: slideRight 1s ease forwards;
 
 } 
 .navbar a {
@@ -37,6 +41,9 @@ body {
     font-weight: 500; 
     margin-left: 35px; 
     transition: .3s; 
+    opacity: 1; 
+    animation: slidetop 5s ease forwards;
+    
 } 
 .navbar a:hover{
     color: #00abf0; 
@@ -47,19 +54,22 @@ body {
     width: 100%; ; 
     justify-content: space-between ; 
     height: 100vh; 
-    background: #081b29 ; 
+    background: #082436 ; 
     display: flex; 
     align-items: center; 
     padding: 70px 10%; 
     min-height: 100vh; 
+    
 } 
 .home-content{
     max-width: 45%; 
     padding-right: 20px; 
     line-height: 1.2;
     color: white; 
+    animation: slideRight 1s ease forwards;
+}
 
-} 
+
 .home-content h1{
     font-size: 3.5em; 
     font-weight: 5px o; 
@@ -73,17 +83,40 @@ body {
 } 
 .home-img{
     max-width: 40%; 
-    height: 400px; 
+    height: 370px; 
     border-radius: 50%; 
     overflow: hidden; 
-    box-shadow: 
-    0 0 40px rgba(0,255,255,0.8),
-    0 0 90px rgba(138,43, 226, 0.6),
-    0 0 100px rgba(0, 255, 255, 0.4); 
-    border-style: solid rgb(47, 0, 255);
     
+    box-shadow: 
+    0 0 40px rgba(0,255,255,0.8), 
+    0 0 90px rgba(138,43,226,0.6), 
+    0 0 100px 20px rgba(0,255,255,0.4); 
+    animation:slideTop 1s ease forwards;
+}
 
-} 
+
+@keyframes slideRight {
+    0% {
+        transform: translateX(-100px);
+        opacity: 0;
+    }
+    100% {
+        transform: translateX(0px);
+        opacity: 1;
+    } 
+}
+@keyframes slideTop {
+    0% {
+        transform: translateY(100px);
+        opacity: 0;
+    }
+    100% {
+        transform: translateY(0px);
+        opacity: 1;
+    } 
+}
+
+
 .home-sci a{
     display: inline-flex; 
     justify-content: center; 
@@ -102,5 +135,76 @@ body {
         0 0 25px #0ef;  
     transition: box-shadow 0,3s ease;
         
+}
+.home-sci a:hover{ 
+    background: #0ef; 
+    color: #0c2231; 
+    box-shadow: 0 0 20px #0ef; 
 
+    
+} 
+.btn-box{
+    display: inline-flex;
+    padding: 12px 28px; 
+    border-radius:40px ; 
+    font-size: 16px; 
+    color: #50a4db; 
+    letter-spacing: 1px; 
+    text-decoration: none; 
+    font-weight: 600; 
+    border-style: solid; 
+    box-shadow: 
+    0 0 5px #0ef, 
+    0 0 10px #0ef;
+} 
+
+.sobremi {
+    display: grid; 
+    grid-template-columns: repeat(2, 1fr) ; 
+    align-items: center; 
+    gap: 1rem;
+} 
+.sobremi-img img{
+    padding-bottom: 20% ; 
+    max-width: 630px ; 
+    height: auto; 
+    width: 100%; 
+    border-radius: 8px; 
+    ;
+
+} 
+.sobremi-text h2{
+    font-size: 60px;
+} 
+.sobremi-text h2 span{
+    color: cyan;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.sobremi-img{
+    width: 370px; 
+    height: 370px; 
+    border-radius: 50%; 
+    overflow: hidden; 
+    box-shadow: 
+    0 0 40px rgba(0,255,255,0.8), 
+    0 0 90px rgba(138,43,226,0.6), 
+    0 0 100px 20px rgba(0,255,255,0.4); 
+} 
+.sobremi{
+    padding-top: 13%;
 }
