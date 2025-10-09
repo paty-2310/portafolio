@@ -15,23 +15,24 @@ body {
     left: 0; 
     width: 100%;   
     padding: 20px 10%; 
-    background: transparent; 
+    background: #0a2d3b; 
     display: flex; 
     justify-content: space-between; 
     align-items: center; 
-    z-index: 100;
+    z-index: 100; 
+    
 
 } 
 .logo{  
     position: relative; 
-    font-size: 25px; 
+    font-size: 30px; 
     color: #fff;
     text-decoration: none; 
     font-weight: 600; 
     cursor: default; 
     opacity: 0; 
-    animation: slideRight 1s ease forwards;
-
+    animation: slideRight 1s ease forwards; 
+    
 } 
 .navbar a {
     display: inline-block;  
@@ -42,7 +43,8 @@ body {
     margin-left: 35px; 
     transition: .3s; 
     opacity: 1; 
-    animation: slidetop 5s ease forwards;
+    animation: slidetop 5s ease forwards; 
+    text-shadow: 0  0 5px #ededed;
     
 } 
 .navbar a:hover{
@@ -82,14 +84,13 @@ body {
 
 } 
 .home-img{
-    max-width: 40%; 
+    max-width: 370px; 
     height: 370px; 
     border-radius: 50%; 
     overflow: hidden; 
-    
     box-shadow: 
     0 0 40px rgba(0,255,255,0.8), 
-    0 0 90px rgba(138,43,226,0.6), 
+    0 0 100px rgba(138,43,226,0.6), 
     0 0 100px 20px rgba(0,255,255,0.4); 
     animation:slideTop 1s ease forwards;
 }
@@ -178,22 +179,20 @@ body {
 } 
 .sobremi-text h2 span{
     color: cyan;
+} 
+.sobremi-text h4{ 
+    font-size: 20px; 
+    font-weight: 600 ; 
+    color: #fff; 
+    line-height:1.7; 
+    margin: 15px 0 30px;
+} 
+.sobremi-text p{
+    color: aliceblue; 
+    font-size: 20px; 
+    line-height: 1.4; 
+    margin-bottom: 4rem;
 }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 .sobremi-img{
     width: 370px; 
@@ -202,9 +201,50 @@ body {
     overflow: hidden; 
     box-shadow: 
     0 0 40px rgba(0,255,255,0.8), 
-    0 0 90px rgba(138,43,226,0.6), 
+    0 0 100px rgba(138,43,226,0.6), 
     0 0 100px 20px rgba(0,255,255,0.4); 
+    
 } 
 .sobremi{
-    padding-top: 13%;
+    padding-top: 10%;
+} 
+
+.container {
+    padding: 90px;
+} 
+.practicas-list{ 
+    color: aliceblue; 
+    font-size: 20px; 
+    line-height: 1.4; 
+    margin-bottom: 4rem;
+} 
+.sub-title{
+    text-align: center; 
+    font-size: 60px; 
+    padding-bottom: 70px;
+} 
+.sub-title span{ 
+    color: cyan; 
+} 
+.practicas-list{
+    display: grid; 
+    grid-template-columns: repeat(auto-fit, minmax(259px, 1fr)); 
+    grid-gap:40px ;
+    margin-top: 50px;
+
+} 
+.practicas-list div{
+    background-color:transparent ; 
+    padding: 40px; 
+    font-size: 13px; 
+    font-weight: 13px; 
+    border-right: 10px;  
+    border-radius: 20px; 
+    transition: background 0.5s transform 0.5s; 
+    box-shadow: 1px 1px 20px #082436, 
+    -1px -1px 40px #0053b8f7;
+}
+.practicas-list div:i{
+    font-size: 50px; 
+    margin-bottom: 10px;
 }
