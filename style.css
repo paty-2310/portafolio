@@ -20,6 +20,8 @@ body {
     justify-content: space-between; 
     align-items: center; 
     z-index: 100; 
+    opacity: 0;
+    animation: slideTop 1s ease forwards;
     
 
 } 
@@ -156,8 +158,15 @@ body {
     border-style: solid; 
     box-shadow: 
     0 0 5px #0ef, 
-    0 0 10px #0ef;
-} 
+    0 0 10px #0ef; 
+    
+}  
+.btn-box:hover{
+    background: #0ef; 
+    color: #0c2231; 
+    box-shadow: 0 0 20px rgb(5, 70, 87); 
+    transform: translateY(-10px);
+}
 
 .sobremi {
     display: grid; 
@@ -170,8 +179,8 @@ body {
     max-width: 630px ; 
     height: auto; 
     width: 100%; 
-    border-radius: 8px; 
-    ;
+    border-radius: 7px; 
+    
 
 } 
 .sobremi-text h2{
@@ -206,7 +215,8 @@ body {
     
 } 
 .sobremi{
-    padding-top: 10%;
+    padding-top: 7%; 
+    margin-left: 7%;
 } 
 
 .container {
@@ -242,9 +252,255 @@ body {
     border-radius: 20px; 
     transition: background 0.5s transform 0.5s; 
     box-shadow: 1px 1px 20px #082436, 
-    -1px -1px 40px #0053b8f7;
+    -1px -1px 40px #0053b8f7; 
+    opacity: 0;
+    animation: slideTop 1s ease forwards; 
+
 }
 .practicas-list div:i{
     font-size: 50px; 
-    margin-bottom: 10px;
+    margin-bottom: 10px; 
+}  
+.practicas-list div h2{
+    font-size: 30px; 
+    font-weight: 500; 
+    margin-bottom: 15px;
+} 
+.practicas-list a{
+    text-decoration: none; 
+    color: #08151f; 
+    font-size: 12px; 
+    margin-top: 28px; 
+    display: inline-block;
 }
+.read{ 
+    display: inline-block; 
+    padding: 12px 20px; 
+    background: #0ef; 
+    border-radius: 40px; 
+    font-size: 16px; 
+    color: #08151f; 
+    letter-spacing: 1px; 
+    text-decoration: none; 
+    font-weight: 600; 
+    opacity: 0;
+    animation: slideTop 1s ease forwards; 
+    box-shadow: #0ef 0 0 15px, 
+    rgb(0, 0, 0) 0 0 10px; 
+
+} 
+.read:hover{
+    background: #0ef; 
+    color: #0c2231; 
+    box-shadow: 0 0 20px #0ef; 
+
+} 
+.practicas-list div:hover{
+    
+    transform: translateY(-10px); 
+    box-shadow: 0 0 20px rgb(5, 70, 87); 
+    
+
+}  
+#code{
+    font-size: 50px; 
+    margin-bottom: 10px; 
+    opacity: 0;
+    animation: slideTop 1s ease forwards; 
+} 
+.contaniner1 {
+    width: 80%;
+    margin: 50px auto;
+}
+
+.tecnicas-bars .bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between; 
+    margin-bottom: 25px;
+}
+
+.tecnicas-bars .bar .info {
+display: flex;
+    justify-content: flex-start; 
+    align-items: center;
+    font-size: 20px;
+    width: 30%; 
+}
+
+.tecnicas-bars .bar .barra-contenido {
+    display: flex;
+    align-items: center; 
+    width: 70%; 
+    
+}
+.tecnicas-bars .bar .info span {
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.tecnicas-bars .bar .progress-line {
+    position: relative;
+    height: 10px;
+    width: 100%; 
+    background: rgba(255, 255, 255, 0.1); 
+    border-radius: 10px;
+    
+    transform: scaleX(0); 
+    transform-origin: left;
+    animation: animateProgress 1s cubic-bezier(1, 0, 0.5, 1) forwards;
+}
+
+@keyframes animateProgress {
+    100% {
+        transform: scaleX(1);
+    }
+}
+
+.progress-line span {
+    height: 100%;
+    position: absolute;
+    border-radius: 10px;
+    background: #00abf0; 
+    animation: fillProgress 1s cubic-bezier(1, 0, 0.5, 1) forwards;
+}
+
+
+.progress-line.html span { width: 10%; }
+.progress-line.css span { width: 20%; }
+.progress-line.python span { width: 30%; } */
+.progress-line.javascript span { width: 5%; } 
+
+@keyframes fillProgress {
+    0% {
+        width: 0%;
+    }
+    100% {
+        
+    }
+} 
+
+.habilidades-circulos {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    padding: 40px 0;
+    margin: 0 auto;
+    width: 80%;
+}
+
+.circulo-skill {
+    position: relative;
+    width: 160px;
+    height: 160px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 20px;
+} 
+
+
+.circulo-skill .outer {
+    height: 160px;
+    width: 160px;
+    border-radius: 50%;
+    padding: 20px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5) inset;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #0c2231; 
+}
+
+.circulo-skill .inner {
+    height: 120px;
+    width: 120px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #0c2231;
+}
+
+.circulo-skill .number {
+    font-weight: 600;
+    font-size: 24px;
+    color: #ededed;
+}
+
+.circulo-skill svg {
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+.circulo-skill circle {
+    fill: none;
+    stroke-width: 10px; 
+    stroke-dasharray: 440; 
+    
+    stroke: rgba(255, 255, 255, 0.2); 
+    stroke-dashoffset: 0; 
+    transition: stroke-dashoffset 0.8s linear;
+} 
+.creativity, .communication, .problem-solving, .teamwork { 
+    stroke: #00abf0; 
+    stroke-dashoffset: 440;  
+    
+    animation: circleFill 1.5s ease-in-out forwards;
+}
+
+
+.circulo-skill circle:nth-child(2) {
+    stroke: #00abf0; 
+    box-shadow: 0 0 10px #00abf0;
+}
+
+.circulo-skill .skill-name {
+    margin-top: 10px;
+    font-size: 16px;
+    font-weight: 500;
+    color: #ededed;
+}
+
+
+.creativity { stroke-dashoffset: calc(440 - (440 * 90) / 100); }
+.communication { stroke-dashoffset: calc(440 - (440 * 65) / 100); }
+.problem-solving { stroke-dashoffset: calc(440 - (440 * 75) / 100); }
+.teamwork { stroke-dashoffset: calc(440 - (440 * 85) / 100); } 
+
+@keyframes circleFill {
+
+    0% { stroke-dashoffset: 440; }
+    
+}
+
+
+.creativity { animation: circleFillCreativity 1.5s ease-in-out forwards; }
+@keyframes circleFillCreativity {
+    100% { stroke-dashoffset: calc(440 - (440 * 90) / 100); }
+}
+
+.communication { animation: circleFillCommunication 1.5s ease-in-out forwards; }
+@keyframes circleFillCommunication {
+    100% { stroke-dashoffset: calc(440 - (440 * 65) / 100); }
+}
+
+.problem-solving { animation: circleFillProblemSolving 1.5s ease-in-out forwards; }
+@keyframes circleFillProblemSolving {
+    100% { stroke-dashoffset: calc(440 - (440 * 75) / 100); }
+}
+
+.teamwork { animation: circleFillTeamwork 1.5s ease-in-out forwards; }
+@keyframes circleFillTeamwork {
+    100% { stroke-dashoffset: calc(440 - (440 * 85) / 100); }
+} 
+#tecnicas {
+    text-align: center;
+    font-size: 60px;
+    padding-bottom: 70px;
+    margin-top: 50px;
+}
+
+
+
