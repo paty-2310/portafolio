@@ -181,6 +181,7 @@ body {
     width: 100%; 
     border-radius: 7px; 
     
+    
 
 } 
 .sobremi-text h2{
@@ -212,6 +213,7 @@ body {
     0 0 40px rgba(0,255,255,0.8), 
     0 0 100px rgba(138,43,226,0.6), 
     0 0 100px 20px rgba(0,255,255,0.4); 
+    margin-left: 7%;
     
 } 
 .sobremi{
